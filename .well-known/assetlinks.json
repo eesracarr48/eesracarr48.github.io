@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.eesracarr48.leftbehindleague",
+        "sha256_cert_fingerprints": ["7D:E1:06:E2:CD:3B:AC:2E:FE:4B:27:77:02:1D:7A:32:27:9E:6A:F5:99:A9:E4:F0:74:25:E8:01:5A:0E:F6:CD"]
+      }
+    }]
