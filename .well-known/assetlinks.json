@@ -1,8 +1,13 @@
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.eesracarr48.leftbehindleague",
-        "sha256_cert_fingerprints": ["7D:E1:06:E2:CD:3B:AC:2E:FE:4B:27:77:02:1D:7A:32:27:9E:6A:F5:99:A9:E4:F0:74:25:E8:01:5A:0E:F6:CD"]
-      }
-    }]
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.eesracarr48.leftbehindleague",
+    "sha256_cert_fingerprints": [
+      "3E:A2:B4:19:C2:98:8B:41:AC:6C:5D:C3:40:87:3D:28:73:E5:AF:71:56:2B:B6:39:DC:66:E6:5A:4C:AC:F3:DA",
+      "B3:5A:11:DC:F8:97:70:5C:3E:A3:96:FF:66:69:1D:FA:3E:88:45:CB:60:FE:68:8F:FF:47:4E:6C:A2:8B:88:F1",
+      "2D:A6:77:73:A7:C6:5C:5B:F5:72:3D:E1:F3:28:5D:AD:16:7D:62:85:21:3D:E8:5D:A3:4A:2C:50:E6:66:63:58",
+      "7D:E1:06:E2:CD:3B:AC:2E:FE:4B:27:77:02:1D:7A:32:27:9E:6A:F5:99:A9:E4:F0:74:25:E8:01:5A:0E:F6:CD"
+    ]
+  }
+}]
